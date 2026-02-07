@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Muhamad Fahad | MERN Stack Developer</title>
+  <meta name="description" content="Futuristic portfolio of Muhamad Fahad, a MERN Stack Developer building modern, high-performance web experiences. Contact: muhammedfahad5466@gmail.com">
+  <meta name="keywords" content="Muhamad Fahad, MERN Stack Developer, React Developer, Node.js, MongoDB, Portfolio">
+  <meta name="author" content="Muhamad Fahad">
+  <meta property="og:title" content="Muhamad Fahad | MERN Stack Developer">
+  <meta property="og:description" content="Interactive futuristic portfolio with projects, services, and contact.">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#0a0a0a">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230a0a0a'/%3E%3Cpath d='M14 46V18h8l10 14 10-14h8v28h-8V30l-10 13-10-13v16h-8Z' fill='%2300e5ff'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Orbitron:wght@500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="preloader" aria-hidden="true">
+    <div class="loader-core"></div>
+    <p>Initializing Experience...</p>
+  </div>
+
+  <canvas id="starfield" aria-hidden="true"></canvas>
+  <div class="bg-gradient" aria-hidden="true"></div>
+  <div class="cursor-dot" aria-hidden="true"></div>
+  <div class="cursor-ring" aria-hidden="true"></div>
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <header class="site-header" id="top">
+    <nav class="navbar container" aria-label="Primary Navigation">
+      <a href="#home" class="brand">MF<span>.</span></a>
+      <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navMenu" aria-label="Toggle navigation menu">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#services" class="nav-link">Services</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home" class="hero section">
+      <div class="container hero-grid">
+        <div class="hero-content" data-parallax="-0.03">
+          <p class="hero-label reveal">Future-ready Developer</p>
+          <h1 class="reveal delay-1">Hi, I'm <span>Muhamad Fahad</span></h1>
+          <p class="type-line reveal delay-2"><span id="typingText"></span><span class="typing-cursor">|</span></p>
+          <p class="hero-desc reveal delay-3">I craft cinematic, conversion-focused digital products with MERN architecture and performance-first engineering.</p>
+          <div class="hero-actions reveal delay-4">
+            <a href="#projects" class="btn btn-glow">View My Work</a>
+            <a href="#contact" class="btn btn-outline">Hire Me</a>
+          </div>
+          <div class="socials reveal delay-5" aria-label="Social Profiles">
+            <a href="https://github.com/Muhamad-Fahad01" target="_blank" rel="noopener" aria-label="GitHub" class="icon-link">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .5a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2.2c-3.3.7-4-1.4-4-1.4-.6-1.3-1.3-1.7-1.3-1.7-1.1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 .1 1.9.7 2.5 1.8.9 1.4 2.5 1 3.1.8.1-.8.4-1.4.7-1.7-2.6-.3-5.3-1.3-5.3-5.8 0-1.3.5-2.4 1.2-3.2 0-.3-.5-1.6.1-3.3 0 0 1-.3 3.3 1.2a11.6 11.6 0 0 1 6 0c2.3-1.5 3.3-1.2 3.3-1.2.6 1.7.1 3 .1 3.3.8.8 1.2 1.9 1.2 3.2 0 4.5-2.7 5.5-5.3 5.8.4.4.8 1.1.8 2.3v3.4c0 .3.2.7.8.6A12 12 0 0 0 12 .5Z"></path></svg>
+            </a>
+            <a href="https://www.linkedin.com/in/muhamad-fahad-8828682a6/" target="_blank" rel="noopener" aria-label="LinkedIn" class="icon-link">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5ZM3 9h4v12H3V9Zm7 0h3.8v1.7h.1c.5-1 1.9-2 3.9-2 4.2 0 5 2.7 5 6.3V21h-4v-5.3c0-1.3 0-2.9-1.8-2.9s-2.1 1.4-2.1 2.8V21h-4V9Z"></path></svg>
+            </a>
+            <a href="https://www.instagram.com/fah.add._/" target="_blank" rel="noopener" aria-label="Instagram" class="icon-link">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7.75 2h8.5A5.75 5.75 0 0 1 22 7.75v8.5A5.75 5.75 0 0 1 16.25 22h-8.5A5.75 5.75 0 0 1 2 16.25v-8.5A5.75 5.75 0 0 1 7.75 2Zm0 1.8A3.95 3.95 0 0 0 3.8 7.75v8.5a3.95 3.95 0 0 0 3.95 3.95h8.5a3.95 3.95 0 0 0 3.95-3.95v-8.5a3.95 3.95 0 0 0-3.95-3.95h-8.5Zm9.1 1.35a1.15 1.15 0 1 1 0 2.3 1.15 1.15 0 0 1 0-2.3ZM12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10Zm0 1.8A3.2 3.2 0 1 0 12 15.2 3.2 3.2 0 0 0 12 8.8Z"></path></svg>
+            </a>
+          </div>
+        </div>
+        <div class="hero-visual reveal delay-2" data-parallax="0.05">
+          <div class="orb orb-1"></div>
+          <div class="orb orb-2"></div>
+          <div class="profile-card" id="profileCard">
+            <img src="assets/fahad-1.jpg" alt="Muhamad Fahad portrait" class="profile-image">
+          </div>
+        </div>
+      </div>
+      <div class="section-divider" aria-hidden="true"></div>
+    </section>
+
+    <section id="about" class="section">
+      <div class="container">
+        <div class="section-title reveal">
+          <p>About</p>
+          <h2>Creative MERN Engineer</h2>
+        </div>
+        <article class="about-card glass reveal">
+          <img src="assets/fahad-2.jpg" alt="Muhamad Fahad in nature" class="about-image">
+          <div>
+            <p>I'm Muhamad Fahad, a Higher Secondary graduate from the Humanities stream, currently learning software development at Brototype. My interest in technology and programming motivated me to transition into the tech field despite my non-technical academic background. I enjoy understanding how software works, solving logical problems, and continuously improving my skills through hands-on practice and real-world learning. My goal is to become a skilled software developer capable of building efficient, scalable, and user-friendly applications, while constantly growing both technically and personally.</p>
+            <div class="counters">
+              <div class="counter-box">
+                <h3 data-count="6">0</h3>
+                <p>Months Experience</p>
+              </div>
+              <div class="counter-box">
+                <h3 data-count="35">0</h3>
+                <p>Projects Delivered</p>
+              </div>
+              <div class="counter-box">
+                <h3 data-count="12">0</h3>
+                <p>Core Technologies</p>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div class="section-divider" aria-hidden="true"></div>
+    </section>
+
+    <section id="skills" class="section">
+      <div class="container">
+        <div class="section-title reveal">
+          <p>Stack</p>
+          <h2>Technical Mastery</h2>
+        </div>
+        <div class="skills-grid glass reveal">
+          <div class="skill" data-level="80"><span>HTML</span><div class="skill-track"><div class="skill-fill"></div></div><b>80%</b></div>
+          <div class="skill" data-level="80"><span>C</span><div class="skill-track"><div class="skill-fill"></div></div><b>80%</b></div>
+          <div class="skill" data-level="50"><span>JAVA</span><div class="skill-track"><div class="skill-fill"></div></div><b>50%</b></div>
+          <div class="skill" data-level="60"><span>CSS</span><div class="skill-track"><div class="skill-fill"></div></div><b>60%</b></div>
+          <div class="skill" data-level="20"><span>JS</span><div class="skill-track"><div class="skill-fill"></div></div><b>20%</b></div>
+          <div class="skill" data-level="90"><span>BOOTSTRAP</span><div class="skill-track"><div class="skill-fill"></div></div><b>90%</b></div>
+        </div>
+      </div>
+      <div class="section-divider" aria-hidden="true"></div>
+    </section>
+
+    <section id="projects" class="section">
+      <div class="container">
+        <div class="section-title reveal">
+          <p>Portfolio</p>
+          <h2>Featured Projects</h2>
+        </div>
+
+        <div class="project-filters reveal">
+          <button class="filter-btn active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="papergrid">Papergrid Clone</button>
+          <button class="filter-btn" data-filter="starbucks">Starbucks Clone</button>
+        </div>
+
+        <div class="projects-grid">
+          <article class="project-card reveal" data-category="papergrid">
+            <div class="project-preview image-preview">
+              <img src="https://image.thum.io/get/width/1600/noanimate/https://muhamad-fahad01.github.io/papergrid-clone/" alt="Papergrid clone project screenshot" loading="lazy">
+            </div>
+            <div class="project-content">
+              <p>Papergrid product showcase clone built with clean layout structure and detailed spacing using pure HTML and CSS.</p>
+              <div class="badges"><span>HTML5</span><span>CSS3</span><span>Responsive UI</span></div>
+              <div class="project-actions"><a href="https://github.com/Muhamad-Fahad01/papergrid-clone" target="_blank" rel="noopener">GitHub</a><a href="https://muhamad-fahad01.github.io/papergrid-clone/" target="_blank" rel="noopener">Live Demo</a></div>
+            </div>
+          </article>
+
+          <article class="project-card reveal" data-category="starbucks">
+            <div class="project-preview image-preview">
+              <img src="https://image.thum.io/get/width/1600/noanimate/https://muhamad-fahad01.github.io/Starbucks-clone-1/" alt="Starbucks clone project screenshot" loading="lazy">
+            </div>
+            <div class="project-content">
+              <p>Starbucks homepage clone focused on component alignment, typography hierarchy, and clean interaction states using only HTML and CSS.</p>
+              <div class="badges"><span>HTML5</span><span>CSS3</span><span>Layout Design</span></div>
+              <div class="project-actions"><a href="https://github.com/Muhamad-Fahad01/Starbucks-clone-1" target="_blank" rel="noopener">GitHub</a><a href="https://muhamad-fahad01.github.io/Starbucks-clone-1/" target="_blank" rel="noopener">Live Demo</a></div>
+            </div>
+          </article>
+        </div>
+      </div>
+      <div class="section-divider" aria-hidden="true"></div>
+    </section>
+
+    <section id="services" class="section">
+      <div class="container">
+        <div class="section-title reveal">
+          <p>Services</p>
+          <h2>What I Build</h2>
+        </div>
+        <div class="services-grid">
+          <article class="service-card glass reveal">
+            <div class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M3 4h18v3H3V4Zm0 6h8v10H3V10Zm10 0h8v4h-8v-4Zm0 6h8v4h-8v-4Z"></path></svg>
+            </div>
+            <h3>Web Development</h3>
+            <p>Production-grade applications with scalable architecture and clean code.</p>
+          </article>
+          <article class="service-card glass reveal">
+            <div class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M4 5h16a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2h-6l-2 3-2-3H4a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2Zm0 2v9h7.1l.9 1.3.9-1.3H20V7H4Z"></path></svg>
+            </div>
+            <h3>Responsive Design</h3>
+            <p>Pixel-perfect, device-optimized experiences from mobile to large displays.</p>
+          </article>
+          <article class="service-card glass reveal">
+            <div class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M7 3h10l4 4v14H3V3h4Zm1 2v2h8V5H8Zm-3 6v8h14V9H5Zm2 1h5v2H7v-2Zm6 0h4v2h-4v-2Zm-6 3h4v2H7v-2Zm5 0h5v2h-5v-2Z"></path></svg>
+            </div>
+            <h3>API Integration</h3>
+            <p>Reliable third-party and custom API integrations with secure workflows.</p>
+          </article>
+          <article class="service-card glass reveal">
+            <div class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M12 2c5.5 0 10 1.8 10 4s-4.5 4-10 4S2 8.2 2 6s4.5-4 10-4Zm0 10c5.5 0 10 1.8 10 4s-4.5 4-10 4-10-1.8-10-4 4.5-4 10-4Zm0-5c5.5 0 10 1.8 10 4s-4.5 4-10 4-10-1.8-10-4 4.5-4 10-4Z"></path></svg>
+            </div>
+            <h3>Database Systems</h3>
+            <p>Efficient MongoDB design, optimization, and robust data modeling strategy.</p>
+          </article>
+        </div>
+      </div>
+      <div class="section-divider" aria-hidden="true"></div>
+    </section>
+
+    <section id="contact" class="section">
+      <div class="container contact-grid">
+        <div class="contact-info reveal">
+          <p class="section-kicker">Contact</p>
+          <h2>Let's Build Something Impactful</h2>
+          <p>Available for freelance projects, product collaborations, and long-term development partnerships.</p>
+          <a href="mailto:muhammedfahad5466@gmail.com" class="email-link">muhammedfahad5466@gmail.com</a>
+          <div class="socials">
+            <a href="https://github.com/Muhamad-Fahad01" target="_blank" rel="noopener" class="btn btn-outline">GitHub</a>
+            <a href="https://www.linkedin.com/in/muhamad-fahad-8828682a6/" target="_blank" rel="noopener" class="btn btn-outline">LinkedIn</a>
+            <a href="https://www.instagram.com/fah.add._/" target="_blank" rel="noopener" class="btn btn-outline">Instagram</a>
+          </div>
+        </div>
+
+        <form class="contact-form glass reveal" id="contactForm" novalidate>
+          <input type="hidden" name="_subject" value="New Portfolio Message from Website">
+          <input type="hidden" name="_captcha" value="false">
+          <input type="text" name="_honey" tabindex="-1" autocomplete="off" style="display:none">
+
+          <label for="name">Name</label>
+          <input type="text" id="name" name="name" required autocomplete="name" placeholder="Your name">
+          <small class="error" id="nameError"></small>
+
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" required autocomplete="email" placeholder="your@email.com">
+          <small class="error" id="emailError"></small>
+
+          <label for="message">Message</label>
+          <textarea id="message" name="message" required rows="5" placeholder="Tell me about your project"></textarea>
+          <small class="error" id="messageError"></small>
+
+          <button type="submit" class="btn btn-glow">Send Message</button>
+          <p class="success-message" id="successMessage">Message sent successfully. I will contact you soon.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <button class="theme-switcher" id="themeSwitcher" aria-label="Switch accent theme">Theme</button>
+  <button class="back-top" id="backToTop" aria-label="Back to top">↑</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
